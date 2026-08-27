@@ -1,6 +1,6 @@
-# Runway Perspective Studio
+# Perspective Studio
 
-An interactive editor for the runway/FOV projection, with a live preview and
+An interactive editor for the FOV projection, with a live preview and
 matching SVG and PNG exports.
 
 ## Start the editor
